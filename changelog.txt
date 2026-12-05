@@ -1,6 +1,13 @@
 NASCAR 26 Garage
 Changelog
 
+v0.0.1-beta.3 | Library search and diagnostics
+
+- Replaced readme.txt with a GitHub-rendered README.md.
+- Added local ZIP filename search with a visible match count.
+- Added an Installed by Garage catalog filter.
+- Added a copyable diagnostics report with no local paths.
+
 v0.0.1-beta.2 | Original manager bundle and AI Race Setup
 
 - Bundled the original NASCAR 26 Mod Manager 1.0.24 and its support files.

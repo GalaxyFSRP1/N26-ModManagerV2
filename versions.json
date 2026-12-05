@@ -1,8 +1,8 @@
 {
-  "version": "0.0.1-beta.2",
-  "build": 2,
-  "url": "https://github.com/GalaxyFSRP1/N26-ModManagerV2/releases/download/v0.0.1-beta.2/NASCAR26-Garage-v0.0.1-beta.2.zip",
-  "size": 55123652,
-  "sha256": "4b82144af4ed8e246093c4e12dc41bd2941c68d57c0a3648a05c4fd9708758a5",
-  "exeSha256": "fb10b4575d44b899b611a78ab4a00ba09a9c8944f0653c6c69ea95bf872c0a19"
+  "version": "0.0.1-beta.3",
+  "build": 3,
+  "url": "https://github.com/GalaxyFSRP1/N26-ModManagerV2/releases/download/v0.0.1-beta.3/NASCAR26-Garage-v0.0.1-beta.3.zip",
+  "size": 55127664,
+  "sha256": "534ab003f542bb4a0da3b35347bb978ba70f354b2dc2c4317f81af948bcae045",
+  "exeSha256": "a6e9943251dee12aa63e9ce8e18ca8a458a2de9ba5dba35428daffed296ebc74"
 }
