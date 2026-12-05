@@ -1,6 +1,13 @@
 NASCAR 26 Garage
 Changelog
 
+v0.0.1-beta.2 | Original manager bundle and AI Race Setup
+
+- Bundled the original NASCAR 26 Mod Manager 1.0.24 and its support files.
+- Added automatic detection and a shortcut to browse the bundled manager.
+- Added Smooth Practice at 98% AI pace, plus starting-camera, HUD, and
+  simulated-grid controls for AI Race Sim.
+
 v0.0.1-beta.1 | Portable ZIP and automatic updates
 
 - Added a portable ZIP with separate data, mods, and bin folders.
