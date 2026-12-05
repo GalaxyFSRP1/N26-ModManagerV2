@@ -1,0 +1,19 @@
+NASCAR 26 Garage
+Changelog
+
+v0.0.0 | Initial beta
+
+- Added one-click installation and removal for AI Race Sim, Blowover,
+  AI Stability Fix, and Controller Rumble on supported Steam builds.
+- Added SHA-256 verification, install receipts, and protection for mod
+  files that were changed after installation.
+- Added a searchable catalog, favorites, build and download filters,
+  and a local ZIP library with package previews.
+- Added AI Race Setup presets and the Stability Workshop with contact
+  tuning, settings rollback, and a searchable contact log.
+- Track installs and career swaps use the original NASCAR 26 Mod Manager.
+- The beta requires the .NET 8 Desktop Runtime (Windows x64). Installation
+  and removal were tested in a mock Steam game folder. Live gameplay has
+  yet to be verified.
+- Includes the redistributable Mods Loader 1.3.3 by Goldensloth1.
+  https://github.com/goldensloth1/NASCAR26-Mod-Manager/releases/tag/v1.0.24
