@@ -1,6 +1,15 @@
 NASCAR 26 Garage
 Changelog
 
+v0.0.1-beta.1 | Portable ZIP and automatic updates
+
+- Added a portable ZIP with separate data, mods, and bin folders.
+- Added original-manager detection and a saved executable picker.
+- Added a GitHub update feed, ZIP and executable checksum verification,
+  update installation after closing Garage, and an executable backup.
+- Added setup and update instructions in readme.txt.
+
+
 v0.0.0 | Initial beta
 
 - Added one-click installation and removal for AI Race Sim, Blowover,
